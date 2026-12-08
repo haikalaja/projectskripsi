@@ -1,0 +1,55 @@
+Coordinated Vessel Arrival Time Prediction and Berth Allocation Optimization for Efficient Port Operations
+(Fei et all - bab 1  & bab 2.2.1)
+
+https://www.sciencedirect.com/science/article/abs/pii/S0029801825010340
+(zhang et all,paragraf ke 2 latar belakang)
+judul: An optimization study on dynamic berth allocation based on vessel arrival time prediction
+
+https://baketrans.kemenhub.go.id/jurnal/index.php/jurnalmtm/article/download/3027/2129
+Pengaruh Konektivitas Transportasi Laut dan Keselamatan Pelayaran terhadap Optimalisasi Pelabuhan di Kabupaten Aceh Singkil
+(taharuddin et al) bab 1 dan bab 2 (2.1.3)
+
+https://www.researchgate.net/publication/384583479_Unveiling_the_Significance_of_Individual_Level_Predictions_A_Comparative_Analysis_of_GRU_and_LSTM_Models_for_Enhanced_Digital_Behavior_Prediction
+latar pendahuluan - deep learning
+Kiyakoglu & Aydin, 2024
+
+Trade-off Analysis of Efficiency and Accuracy in GRU vs LSTM
+https://www.itm-conferences.org/articles/itmconf/pdf/2025/11/itmconf_acaai2025_01017.pdf
+kelebihan gru & cara kerjanya
+yang (2025)
+
+Unemployment rate forecasting: LSTM‑GRU hybrid approach
+https://doi.org/10.1186/s12651-023-00345-8
+research gap hybrid di latar belakang terakhir
+ Yurtsever 2023
+
+Prediction of vessel arrival time to port: a review of current studies
+https://doi.org/10.1080/03088839.2025.2488376
+jiang et all 2026 bab 2.1.1
+
+Coordinated Vessel Arrival Time Prediction and Berth Allocation Optimization for Efficient Port Operations
+Journal of Marine Science and Engineering 14(8):758, DOI 10.3390/jmse14080758 
+fei et al 2026 bab 2.2.2
+
+
+High-Accuracy ETA Prediction for Long-Distance Tramp Shipping: A Stacked Ensemble Approach
+Huang et al 2026 - bab  (2.2.2)
+	
+Review of deep learning: concepts, CNN architectures, challenges, applications, future directions
+Alzubaidi et al., 2021 (bab 2.3)
+
+Artificial intelligence and classical statistical models for time series forecasting: a comprehensive review
+Houssein et al 2025 bab 2.4.1
+
+Recurrent Neural Networks: A Comprehensive Review of Architectures, Variants, and Applications
+Mienye et al 2024 (bab 2.4.2)
+
+
+Recurrent Neural Networks and Long Short-Term Memory Networks: Tutorial and Survey
+Ghojogh dan Ghodsi (2023) - ref 2.5.1 & 2.6
+
+Application of Recurrent Neural Network Bi-Long Short-Term Memory, Gated Recurrent Unit and Bi-Gated Recurrent Unit for Forecasting Rupiah Against Dollar (USD) Exchange Rate
+Fayyad et al 2024 (bab 2.6.2)
+
+Forecast evaluation for data scientists: common pitfalls and best practices
+Hewamalage et al., 2022). bab 2.7
